@@ -1,36 +1,30 @@
 # SworldCraft — RavenMap
 
-RavenMap ajoute une mini-carte ronde cerclée de runes, un atlas grand écran avec relief et grille de chunks et des territoires liés au solde RunePurse. Le menu reprend la pierre sombre, les runes cyan et les accents bronze de RuneGuild.
+**Explore your world. Mark what matters. Claim your territory.**
+
+RavenMap is a Norse-inspired Minecraft minimap and world atlas by **FourthRuneStudio**. From the forests of the Overworld to the floating paths of Yggdrasil, explore a map framed in carved stone and bronze, beneath a title flanked by two sculpted ravens.
+
+![RavenMap showing Yggdrasil against a starry backdrop](./iggdrasil.webp)
+
+## Explore and find your way
+
+- Open the full-screen atlas with **M** and switch between visited dimensions.
+- Zoom toward your cursor and pan across terrain that gains detail as you explore.
+- Press **B** to mark your current location. Waypoints show their name and distance when they enter your field of view.
+- Keep your bearings with a circular minimap framed in carved stone and cyan runes.
+
+![RavenMap displaying forests, rivers, and coastlines in the Overworld](./map_overworld.webp)
+
+## Claim land and build together
+
+- Open **Claims** on the map. **Left-drag** to claim multiple chunks and **right-drag** to release chunks you can manage.
+- Start with **20 free claims**. Paid claims use **RunePurse** coins, and a paid batch shows its total before you confirm.
+- Create or join a guild through the **Guilds** menu. Guilds share territory, and their names appear over their claims on the map.
+
+![RavenMap guild directory with its carved RAVEN header](./guilde.webp)
 
 ## Installation
 
-Minecraft Java **26.3**, **NeoForge 26.3.0.102**, **Java 25**, **RunePurse 0.1.1**. Place les deux JAR dans `mods/`. En multijoueur, installe-les sur le serveur et chaque client. RuneGuild peut rester installé pour alimenter le même solde avec ses récompenses.
+**Minecraft Java 26.3** · **NeoForge 26.3.0.102** · **Java 25** · **RunePurse 0.1.1**
 
-## En jeu
-
-- **M** ou **`/ravenmap`** ouvre la carte. Clique pour sélectionner un chunk, glisse pour déplacer la carte et utilise la molette pour zoomer autour du curseur. Le contour doré indique la sélection.
-- Utilise les flèches en haut du menu pour passer d’une dimension visitée à l’autre. Overworld, Nether, End et dimensions de mods sont enregistrés séparément. La carte se remplit en explorant, à raison d’un échantillon de surface par bloc. Les zones de la 0.1.0 restent visibles et gagnent en détail lorsque tu les revisites. Dans les dimensions à plafond, elle échantillonne le terrain près de ta hauteur.
-- **B** ouvre le menu pour créer un repère à ta position. Tu peux aussi sélectionner un point sur la carte, le nommer et cliquer sur **Ajouter un repère**. Le petit **>** à côté permet de parcourir les repères. Ils sont visibles sur la carte et la mini-carte de leur dimension.
-- Sélectionne un chunk chargé à huit chunks de toi au maximum, dans ta dimension actuelle, puis clique sur **Acheter le chunk**. Les **20 premiers territoires détenus** sont gratuits, toutes dimensions confondues. Les suivants coûtent **100 pièces RunePurse** par défaut. Le menu affiche le prix et demande confirmation avant le débit.
-- Tes territoires apparaissent en cyan et ceux des autres en cuivre lorsqu’ils sont proches. Les chunks revendiqués protègent notamment la casse, la pose, l’usage direct de blocs, les dégâts de blocs par explosion et les mouvements de pistons depuis un autre territoire. Un propriétaire peut libérer son chunk sans remboursement.
-
-## Revendiquer plusieurs chunks
-
-Active **Claims** dans la carte. Maintiens le **clic gauche** et passe sur les chunks à revendiquer. Maintiens le **clic droit** pour libérer les tiens. La sélection est envoyée au relâchement, par gestes de 64 chunks maximum. Un geste payant affiche le prix total et demande une seule confirmation. Glisse avec le clic de la molette pour déplacer la carte pendant ce mode.
-
-## Vide astral, guildes et repères
-
-La carte et l’annuaire des guildes partagent le cadre de pierre et de bronze **RAVEN**, avec son titre gravé, ses corbeaux et le médaillon d’Yggdrasil.
-
-- Le ciel étoilé apparaît derrière les zones inexplorées et le vide naturel, dans toutes les dimensions. Le bouton **Grille** affiche le quadrillage des chunks.
-- Ouvre **M → Guildes** pour créer une guilde, rejoindre une guilde à adhésion libre ou consulter ses territoires avec **Carte**. Les noms apparaissent sur la carte et au survol des claims. Le bouton **Carte** centre la vue sur un territoire de la guilde.
-- Les nouveaux claims d’un membre sont communs à sa guilde. La guilde dispose de **20 claims gratuits partagés**. Au-delà, le membre qui achète paie depuis son RunePurse. Les membres peuvent construire sur les claims communs et seul le chef peut les libérer. Le chef peut dissoudre une guilde une fois ses claims libérés et ses membres partis. Les claims personnels existants restent personnels.
-- En jeu, un waypoint dans le champ de vision affiche son nom et sa distance. Les repères restent personnels et associés à leur dimension.
-
-Les territoires sont enregistrés dans la sauvegarde du monde. Les cartes et repères personnels sont enregistrés sur le client dans `ravenmap/`, par monde, joueur et dimension.
-
-## Configuration et compilation
-
-Change `pricePerChunk` dans `config/ravenmap-local.toml` sur le serveur, ou dans la configuration locale en solo.
-
-Avec un JDK 25, lance `./gradlew build` ou `gradlew.bat build` sous Windows. Le JAR est produit dans `build/libs/`.
+Place RavenMap and RunePurse in your `mods` folder. For multiplayer, install both mods on the server and on each client.
